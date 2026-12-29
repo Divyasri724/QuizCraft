@@ -1,0 +1,10 @@
+What is the extension of a Python file?|.py
+Which keyword is used to define a function?|def
+Which function displays output in Python?|print
+Which data type stores True or False?|bool
+Which symbol is used for comments in Python?|#
+Which keyword is used for a loop over a sequence?|for
+Which data type stores multiple values in square brackets?|list
+Which function is used to find the length of a list?|len
+Which keyword is used to make a decision?|if
+Which operator is used for equality comparison?|==
