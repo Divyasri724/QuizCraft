@@ -1,64 +1,85 @@
-# QuizCraft – Terminal Quiz Application
+# QuizCraft – Quiz Application
 
 ## About the Project
-QuizCraft is a simple Python-based terminal quiz application that allows users to answer randomly selected questions and view their final scores.
+QuizCraft is a Python-based quiz application that allows users to play quizzes from different decks, answer multiple-choice and typed questions, and track their progress.
 
 ## Features
-- Loads questions from a text file.
-- Supports at least 10 questions.
-- Randomly shuffles questions.
-- Allows users to choose the number of questions.
-- Checks answers without considering uppercase or lowercase letters.
-- Displays correct and incorrect answers.
-- Calculates the final score and percentage.
-- Provides an option to play again.
-- Skips blank or incorrectly formatted lines.
+- Multiple quiz decks.
+- Questions loaded from a JSON file.
+- Object-oriented programming using Python classes.
+- Multiple-choice questions with A, B, C, D options.
+- Typed-answer questions.
+- Automatic answer checking.
+- Random question order.
+- Player name-based progress tracking.
+- Saves quiz results automatically.
+- Displays attempts and best scores for each deck.
+- Separate statistics for different players.
 
 ## Project Structure
 
 QuizCraft/
 - quiz.py
 - questions.txt
+- decks.json
+- models.py
+- storage.py
+- main.py
+- progress.json
 - README.md
 
 ## Requirements
 - Python 3 installed.
-- Any code editor (VS Code recommended).
+- VS Code or another Python editor.
 
 ## How to Run
 
 1. Download or clone the project.
-2. Open the project folder in VS Code.
+2. Open the QuizCraft folder in VS Code.
 3. Open the terminal.
-4. Run the following command:
+4. Run:
 
 ```bash
-python quiz.py
+python main.py
 ```
 
-5. Enter the number of questions you want to answer.
-6. Answer the questions and view your results.
+5. Enter your name.
+6. Choose a quiz deck.
+7. Answer the questions.
+8. View your statistics from the main menu.
 
 ## How to Add Questions
 
-Open `questions.txt` and add questions using this format:
+Open `decks.json`.
 
-```text
-Question|Answer
+Each deck contains a name and a list of questions.
+
+### Multiple-Choice Question
+
+```json
+{
+    "text": "Which function displays output in Python?",
+    "answer": "print",
+    "choices": ["input", "display", "print", "show"]
+}
 ```
 
-Example:
+### Typed-Answer Question
 
-```text
-What is Python?|Programming Language
+```json
+{
+    "text": "What is the extension of a Python file?",
+    "answer": ".py"
+}
 ```
 
-Each question and answer must be written on a separate line.
+Add questions inside the appropriate deck's questions list.
 
 ## Technologies Used
 - Python
-- Random Module
+- JSON
 - File Handling
+- Object-Oriented Programming
 
 ## Author
 Divya Sri

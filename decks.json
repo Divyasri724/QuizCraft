@@ -1,0 +1,82 @@
+{
+    "decks": [
+        {
+            "name": "Python",
+            "questions": [
+                {
+                    "text": "Which keyword is used to define a function?",
+                    "answer": "def",
+                    "choices": ["function", "def", "fun", "define"]
+                },
+                {
+                    "text": "Which function displays output in Python?",
+                    "answer": "print",
+                    "choices": ["input", "display", "print", "show"]
+                },
+                {
+                    "text": "Which data type stores True or False?",
+                    "answer": "bool",
+                    "choices": ["int", "str", "list", "bool"]
+                },
+                {
+                    "text": "Which symbol is used for comments?",
+                    "answer": "#",
+                    "choices": ["//", "#", "/*", "$"]
+                },
+                {
+                    "text": "Which function finds the length of a list?",
+                    "answer": "len",
+                    "choices": ["count", "size", "len", "length"]
+                },
+                {
+                    "text": "What is the file extension of a Python file?",
+                    "answer": ".py"
+                }
+            ]
+        },
+        {
+            "name": "Computer Basics",
+            "questions": [
+                {
+                    "text": "What does CPU stand for?",
+                    "answer": "Central Processing Unit",
+                    "choices": [
+                        "Central Processing Unit",
+                        "Computer Personal Unit",
+                        "Central Program Utility",
+                        "Control Processing User"
+                    ]
+                },
+                {
+                    "text": "Which device is used to enter text?",
+                    "answer": "Keyboard",
+                    "choices": ["Monitor", "Printer", "Keyboard", "Speaker"]
+                },
+                {
+                    "text": "Which one is an operating system?",
+                    "answer": "Windows",
+                    "choices": ["Python", "Windows", "HTML", "Google"]
+                },
+                {
+                    "text": "What does RAM stand for?",
+                    "answer": "Random Access Memory",
+                    "choices": [
+                        "Read Access Memory",
+                        "Random Access Memory",
+                        "Run Access Module",
+                        "Rapid Action Memory"
+                    ]
+                },
+                {
+                    "text": "Which device displays computer output?",
+                    "answer": "Monitor",
+                    "choices": ["Mouse", "Keyboard", "Monitor", "Scanner"]
+                },
+                {
+                    "text": "What does HTML stand for?",
+                    "answer": "HyperText Markup Language"
+                }
+            ]
+        }
+    ]
+}
