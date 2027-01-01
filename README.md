@@ -18,15 +18,17 @@ QuizCraft is a Python-based quiz application that allows users to play quizzes f
 
 ## Project Structure
 
+```text
 QuizCraft/
-- quiz.py
-- questions.txt
-- decks.json
-- models.py
-- storage.py
-- main.py
-- progress.json
-- README.md
+├── .gitignore
+├── main.py
+├── models.py
+├── quiz.py
+├── storage.py
+├── decks.json
+├── questions.txt
+└── README.md
+```
 
 ## Requirements
 - Python 3 installed.
@@ -73,21 +75,4 @@ Each deck contains a name and a list of questions.
 }
 ```
 
-Add questions inside the appropriate deck's questions list.
-
-## Technologies Used
-- Python
-- JSON
-- File Handling
-- Object-Oriented Programming
-
-## Author
-Divya Sri
-
-## Internship
-
-This project was built during the remote [Python internship](https://www.skill-me-intern.in/internships/python?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). This Week 1 milestone was reviewed and approved by the SkillMe team.
-
-[![SkillMe Python internship](https://img.shields.io/static/v1?label=SkillMe&message=Python%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=5060)
-
-Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=5060
+Add questions inside the appropriate deck's questions
